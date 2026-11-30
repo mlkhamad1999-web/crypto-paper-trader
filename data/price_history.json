@@ -11695,5 +11695,18 @@
       "xvs": 2.24
     },
     "portfolio_value_usd": 11.273586
+  },
+  {
+    "ts": "2026-11-30T19:53:20Z",
+    "epoch": 1796068400,
+    "prices": {
+      "tendies": 0.0026584,
+      "cashcat": 0.056188,
+      "fox": 9.809e-05,
+      "pump": 0.00261596,
+      "lista": 0.098353,
+      "xvs": 2.22
+    },
+    "portfolio_value_usd": 11.255861
   }
 ]
