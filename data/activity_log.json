@@ -1,19 +1,5 @@
 [
   {
-    "ts": "2026-08-31T15:19:05Z",
-    "epoch": 1788189545,
-    "actor": "cron",
-    "action": "refresh",
-    "details": "Hourly refresh: 6/6 prices fetched, 0 rule(s) triggered. P&L: $7.00 (+233.22%)",
-    "data": {
-      "fetched": 6,
-      "total": 6,
-      "rules_triggered": 0,
-      "portfolio_value": 9.996544970161548,
-      "pnl_pct": 233.2181656720516
-    }
-  },
-  {
     "ts": "2026-08-31T20:52:21Z",
     "epoch": 1788209541,
     "actor": "cron",
@@ -14014,6 +14000,20 @@
       "rules_triggered": 0,
       "portfolio_value": 11.19510029962052,
       "pnl_pct": 83.52623442000858
+    }
+  },
+  {
+    "ts": "2026-12-25T16:28:37Z",
+    "epoch": 1798216117,
+    "actor": "cron",
+    "action": "refresh",
+    "details": "Hourly refresh: 6/6 prices fetched, 0 rule(s) triggered. P&L: $5.12 (+83.96%)",
+    "data": {
+      "fetched": 6,
+      "total": 6,
+      "rules_triggered": 0,
+      "portfolio_value": 11.22183428989792,
+      "pnl_pct": 83.96449655570365
     }
   }
 ]
