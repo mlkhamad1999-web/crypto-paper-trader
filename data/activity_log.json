@@ -2,17 +2,6 @@
   {
     "ts": "2026-09-02T18:30:06Z",
     "epoch": 1788373806,
-    "actor": "system",
-    "action": "rule_error",
-    "details": "Failed to execute rule 'tp-gai-basket-2x' on TENDIES: Insufficient balance: have 32.04390784, want to sell 32.043907845",
-    "data": {
-      "rule_id": "tp-gai-basket-2x",
-      "error": "Insufficient balance: have 32.04390784, want to sell 32.043907845"
-    }
-  },
-  {
-    "ts": "2026-09-02T18:30:06Z",
-    "epoch": 1788373806,
     "actor": "cron",
     "action": "refresh",
     "details": "Hourly refresh: 6/6 prices fetched, 1 rule(s) triggered. P&L: $8.29 (+331.60%)",
@@ -14009,6 +13998,20 @@
       "rules_triggered": 0,
       "portfolio_value": 11.09198548142152,
       "pnl_pct": 81.83582756428727
+    }
+  },
+  {
+    "ts": "2026-12-29T02:35:55Z",
+    "epoch": 1798511755,
+    "actor": "cron",
+    "action": "refresh",
+    "details": "Hourly refresh: 6/6 prices fetched, 0 rule(s) triggered. P&L: $5.00 (+81.92%)",
+    "data": {
+      "fetched": 6,
+      "total": 6,
+      "rules_triggered": 0,
+      "portfolio_value": 11.0972927820658,
+      "pnl_pct": 81.92283249288201
     }
   }
 ]
