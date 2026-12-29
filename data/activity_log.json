@@ -2,25 +2,6 @@
   {
     "ts": "2026-09-02T21:12:15Z",
     "epoch": 1788383535,
-    "actor": "gAi",
-    "action": "rule_triggered",
-    "details": "Rule 'tp-gai-basket-2x' triggered: take_profit on TENDIES at +125.60% P&L \u2192 sell_50pct",
-    "data": {
-      "rule_id": "tp-gai-basket-2x",
-      "rule_type": "take_profit",
-      "token_id": "tendies",
-      "ticker": "TENDIES",
-      "pnl_pct_at_trigger": 125.59987794663425,
-      "threshold": 100,
-      "action": "sell_50pct",
-      "trade_id": "7b55dd9b-f633-4817-a11c-d0bd40055be1",
-      "amount_sold": 16.02195392,
-      "price_usd": 0.03520168
-    }
-  },
-  {
-    "ts": "2026-09-02T21:12:15Z",
-    "epoch": 1788383535,
     "actor": "cron",
     "action": "refresh",
     "details": "Hourly refresh: 6/6 prices fetched, 2 rule(s) triggered. P&L: $8.91 (+445.49%)",
@@ -14007,6 +13988,20 @@
       "rules_triggered": 0,
       "portfolio_value": 11.07837560265604,
       "pnl_pct": 81.61271479764004
+    }
+  },
+  {
+    "ts": "2026-12-29T23:47:09Z",
+    "epoch": 1798588029,
+    "actor": "cron",
+    "action": "refresh",
+    "details": "Hourly refresh: 6/6 prices fetched, 0 rule(s) triggered. P&L: $4.97 (+81.46%)",
+    "data": {
+      "fetched": 6,
+      "total": 6,
+      "rules_triggered": 0,
+      "portfolio_value": 11.06913487154028,
+      "pnl_pct": 81.46122740229971
     }
   }
 ]
